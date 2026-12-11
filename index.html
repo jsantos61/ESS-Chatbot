@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Genesys Cloud Web Messaging test page">
+  <title>Genesys Cloud Web Messaging Test</title>
+  <style>
+    body { font-family: system-ui, -apple-system, Segoe UI, sans-serif; margin: 0; background: #f5f7fb; color: #17243a; }
+    main { max-width: 720px; margin: 12vh auto; padding: 32px; background: white; border-radius: 14px; box-shadow: 0 6px 28px #17243a14; }
+    h1 { margin-top: 0; } p { line-height: 1.6; }
+  </style>
+  <script type="text/javascript" charset="utf-8">
+    (function (g, e, n, es, ys) {
+      g['_genesysJs'] = e;
+      g[e] = g[e] || function () {
+        (g[e].q = g[e].q || []).push(arguments);
+      };
+      g[e].t = 1 * new Date();
+      g[e].c = es;
+      ys = document.createElement('script');
+      ys.async = 1;
+      ys.src = n;
+      ys.charset = 'utf-8';
+      document.head.appendChild(ys);
+    })(window, 'Genesys', 'https://apps.use2.us-gov-pure.cloud/genesys-bootstrap/genesys.min.js', {
+      environment: 'fedramp-use2-core',
+      deploymentId: '66fc82ca-0755-4479-b745-e3a00fe627ef'
+    });
+  </script>
+</head>
+<body>
+  <main>
+    <h1>Genesys Cloud Web Messaging Test</h1>
+    <p>This page loads the Genesys Cloud Web Messaging deployment.</p>
+    <p>If the deployment is configured and this website's domain is allowed, the messaging launcher should appear on the page.</p>
+  </main>
+</body>
+</html>
